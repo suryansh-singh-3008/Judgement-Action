@@ -24,6 +24,7 @@ ENV/
 backend/uploads/
 backend_v2/uploads/
 *.pdf
+backend/config/serviceAccountKey.json
 
 # IDEs
 .vscode/
